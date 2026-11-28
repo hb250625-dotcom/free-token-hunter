@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T23:52:41",
+  "generated_at": "2026-11-28T22:20:50",
   "count": 50,
   "candidates": [
     {
@@ -285,6 +285,12 @@
       "source": "free-for-dev"
     },
     {
+      "name": "TradingCalendars",
+      "url": "https://tradingcalendars.com",
+      "desc": "Offers a free plan for Market Holidays API (10 API calls a day, no card). FX, bank, payment-system, and exchange calendars for fintech and market infrastructure",
+      "source": "free-for-dev"
+    },
+    {
       "name": "Trophy",
       "url": "https://trophy.so",
       "desc": "Trophy is the gamification layer for consumer apps. Use pre-built APIs and open-source UI components to ship achievements, streaks, points, leaderboards and mor",
@@ -294,12 +300,6 @@
       "name": "vatnode",
       "url": "https://vatnode.dev",
       "desc": "EU VAT number validation REST API with VIES and national tax-registry fallback, returning the official VIES consultation number for audit records. Free tier of ",
-      "source": "free-for-dev"
-    },
-    {
-      "name": "VPNDetection",
-      "url": "https://vpndetection.io",
-      "desc": "VPN, proxy and hosting detection API for any IP address. The free plan answers the VPN, Tor and relay flags, country and ASN, with no API key, signup or monthly",
       "source": "free-for-dev"
     }
   ]
