@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:35:49",
+  "generated_at": "2026-12-08T04:46:05",
   "count": 50,
   "candidates": [
     {
@@ -48,6 +48,12 @@
       "name": "APIVerve",
       "url": "https://apiverve.com",
       "desc": "Get instant access to over 120+ APIs for free, built with quality, consistency, and reliability in mind. The free plan covers up to 50 API Tokens per month. (Po",
+      "source": "free-for-dev"
+    },
+    {
+      "name": "AssetFeed",
+      "url": "https://assetfeed.com/models",
+      "desc": "AI text detection, OCR, text embeddings, reranking and finance news classification models. Our free plan includes 100 credits and our AI models in the browser a",
       "source": "free-for-dev"
     },
     {
@@ -294,12 +300,6 @@
       "name": "Trophy",
       "url": "https://trophy.so",
       "desc": "Trophy is the gamification layer for consumer apps. Use pre-built APIs and open-source UI components to ship achievements, streaks, points, leaderboards and mor",
-      "source": "free-for-dev"
-    },
-    {
-      "name": "vatnode",
-      "url": "https://vatnode.dev",
-      "desc": "EU VAT number validation REST API with VIES and national tax-registry fallback, returning the official VIES consultation number for audit records. Free tier of ",
       "source": "free-for-dev"
     }
   ]
