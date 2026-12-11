@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:02:45",
+  "generated_at": "2026-12-11T07:54:03",
   "count": 50,
   "candidates": [
     {
@@ -47,7 +47,7 @@
     {
       "name": "APIVerve",
       "url": "https://apiverve.com",
-      "desc": "Get instant access to over 120+ APIs for free, built with quality, consistency, and reliability in mind. The free plan covers up to 50 API Tokens per month. (Po",
+      "desc": "Get instant access to over 430+ APIs, built with quality, consistency, and reliability in mind. The free plan includes 200 credits per month, no credit card req",
       "source": "free-for-dev"
     },
     {
@@ -225,6 +225,12 @@
       "source": "free-for-dev"
     },
     {
+      "name": "Onyxcine PDF API",
+      "url": "https://onyxcine.com/pdf",
+      "desc": "Generate PDFs, screenshots, and OG cards from HTML, Markdown, URLs, or JSON templates. Free tier includes 50 renders/month with 2x rollover, no credit card requ",
+      "source": "free-for-dev"
+    },
+    {
       "name": "PDF-API.io",
       "url": "https://pdf-api.io",
       "desc": "PDF Automation API, visual template editor or HTML to PDF, dynamic data integration, and PDF rendering with an API. The free plan comes with one template, 100 P",
@@ -294,12 +300,6 @@
       "name": "TradingCalendars",
       "url": "https://tradingcalendars.com",
       "desc": "Offers a free plan for Market Holidays API (10 API calls a day, no card). FX, bank, payment-system, and exchange calendars for fintech and market infrastructure",
-      "source": "free-for-dev"
-    },
-    {
-      "name": "Trophy",
-      "url": "https://trophy.so",
-      "desc": "Trophy is the gamification layer for consumer apps. Use pre-built APIs and open-source UI components to ship achievements, streaks, points, leaderboards and mor",
       "source": "free-for-dev"
     }
   ]
