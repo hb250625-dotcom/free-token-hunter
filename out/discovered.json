@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:14:13",
+  "generated_at": "2026-12-18T20:16:26",
   "count": 50,
   "candidates": [
     {
@@ -72,6 +72,12 @@
       "name": "CarAPI.dev",
       "url": "https://carapi.dev",
       "desc": "Comprehensive automotive data API with VIN decoding, stolen vehicle checks, vehicle valuation, inspection data, and more. Free tier includes 100 requests/month ",
+      "source": "free-for-dev"
+    },
+    {
+      "name": "Carimagery",
+      "url": "https://carimageryapi.com",
+      "desc": "Car, van, truck and motorcycle images on a transparent background by make, model, year and color, as WebP or PNG. The free tier includes 100 images per month, n",
       "source": "free-for-dev"
     },
     {
@@ -294,12 +300,6 @@
       "name": "Tavily AI",
       "url": "https://tavily.com/",
       "desc": "API for online search and rapid insights and comprehensive research, with the capability of organization of research results. 1000 request/month for the Free ti",
-      "source": "free-for-dev"
-    },
-    {
-      "name": "TradingCalendars",
-      "url": "https://tradingcalendars.com",
-      "desc": "Offers a free plan for Market Holidays API (10 API calls a day, no card). FX, bank, payment-system, and exchange calendars for fintech and market infrastructure",
       "source": "free-for-dev"
     }
   ]
