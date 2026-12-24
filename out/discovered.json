@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:01:09",
+  "generated_at": "2026-12-24T20:58:59",
   "count": 50,
   "candidates": [
     {
@@ -153,6 +153,12 @@
       "source": "free-for-dev"
     },
     {
+      "name": "IP Geolocation API by ipwho.org",
+      "url": "https://ipwho.org/",
+      "desc": "2,000 free requests per day, with every data field and no credit card. $10 a month (billed yearly) buys 250,000 requests per day. Fast, enterprise grade API at ",
+      "source": "free-for-dev"
+    },
+    {
       "name": "IP2Location.io",
       "url": "https://www.ip2location.io/",
       "desc": "Freemium, fast, and reliable IP geolocation API. Get data like city, coordinates, ISP, ASN, AS data and more. The free plan includes 50k credits per month. IP2L",
@@ -198,6 +204,12 @@
       "name": "Labelixa",
       "url": "https://labelixa.com",
       "desc": "Zebra ZPL label rendering and validation API and browser viewer. Free tier includes an anonymous rendering quota and barcode generation with no watermark, no ca",
+      "source": "free-for-dev"
+    },
+    {
+      "name": "MailPeel",
+      "url": "https://mailpeel.com",
+      "desc": "AI email parser that turns forwarded emails into structured JSON for webhooks, Google Sheets, CSV, REST API, and MCP. Free tier includes 50 emails/month, 2 pars",
       "source": "free-for-dev"
     },
     {
@@ -288,18 +300,6 @@
       "name": "SmartParse",
       "url": "https://smartparse.io",
       "desc": "SmartParse is a data migration and CSV to API platform that offers time- and cost-saving developer tools. The Free tier includes 300 Processing Units per month,",
-      "source": "free-for-dev"
-    },
-    {
-      "name": "Sofodata",
-      "url": "https://www.sofodata.com/",
-      "desc": "Create secure RESTful APIs from CSV files. Upload a CSV file and instantly access the data via its API allowing faster application development. The free plan in",
-      "source": "free-for-dev"
-    },
-    {
-      "name": "Tavily AI",
-      "url": "https://tavily.com/",
-      "desc": "API for online search and rapid insights and comprehensive research, with the capability of organization of research results. 1000 request/month for the Free ti",
       "source": "free-for-dev"
     }
   ]
