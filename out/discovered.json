@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:59:13",
+  "generated_at": "2026-12-30T23:23:38",
   "count": 50,
   "candidates": [
     {
@@ -225,12 +225,6 @@
       "source": "free-for-dev"
     },
     {
-      "name": "Mockfly",
-      "url": "https://www.mockfly.dev/",
-      "desc": "Mockfly is a trusted development tool for API mocking and feature flag management. Quickly generate and control mock APIs with an intuitive interface. The free ",
-      "source": "free-for-dev"
-    },
-    {
       "name": "Network Data Labs",
       "url": "https://www.networkdatalabs.com",
       "desc": "An IP geolocation API with accuracy radius and confidence level, ASN, and Tor, known VPN, privacy relay and hosting signals. The free plan includes 1,000 reques",
@@ -300,6 +294,12 @@
       "name": "SmartParse",
       "url": "https://smartparse.io",
       "desc": "SmartParse is a data migration and CSV to API platform that offers time- and cost-saving developer tools. The Free tier includes 300 Processing Units per month,",
+      "source": "free-for-dev"
+    },
+    {
+      "name": "Sofodata",
+      "url": "https://www.sofodata.com/",
+      "desc": "Create secure RESTful APIs from CSV files. Upload a CSV file and instantly access the data via its API allowing faster application development. The free plan in",
       "source": "free-for-dev"
     }
   ]
