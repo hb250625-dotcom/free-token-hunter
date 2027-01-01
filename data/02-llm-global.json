@@ -448,6 +448,36 @@
       "verify": { "type": "manual", "note": "各模型 endpoint 不同，从控制台复制示例即可" },
       "tips": ["对数据主权有要求的欧洲项目是个不错的备选"],
       "risks": ["免费层限速较严，不适合批量任务"]
+    },
+    {
+      "id": "builditomi",
+      "name": "BuildItOmi（Arka API）",
+      "aka": ["Arka", "BuildItOmi"],
+      "category": "llm-api",
+      "region": "global",
+      "url": "https://arka.builditomi.com",
+      "claim_url": "https://arka.builditomi.com/keys",
+      "docs_url": "https://arka.builditomi.com/docs",
+      "quota": "每个账号一次性赠送 1000 万 tokens，可用模型 Arka 1.3 Max（arka-1.3-max），上下文 262,144 tokens，支持文本、图片、音频输入",
+      "validity": "无到期时间，用完为止",
+      "reset": "一次性发放，不重置",
+      "needs": { "card": false, "phone": false, "realname": false, "vpn": true, "student": false },
+      "difficulty": 1,
+      "score": 6.5,
+      "tags": ["OpenAI兼容", "多模态", "代码模型"],
+      "signup": ["打开 https://arka.builditomi.com/keys 注册账号"],
+      "claim": [
+        "在 Keys 页面创建 API Key",
+        "base_url 填 https://api.builditomi.com/v1，模型名填 arka-1.3-max"
+      ],
+      "verify": {
+        "type": "openai_compatible",
+        "base_url": "https://api.builditomi.com/v1",
+        "model": "arka-1.3-max",
+        "env": "ARKA_API_KEY"
+      },
+      "tips": ["也提供 /v1/messages 接口，可接入 Claude Code"],
+      "risks": ["赠送额度用完后按量计费：输入 $0.10、输出 $0.40（每百万 tokens）"]
     }
   ]
 }
